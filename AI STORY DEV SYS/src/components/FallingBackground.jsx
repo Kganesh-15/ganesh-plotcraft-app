@@ -2,7 +2,7 @@ import React, { useMemo } from "react";
 
 // What drifts through the background for every theme. "dir" is "down" (falls) or "up" (floats up).
 const SETS = {
-  standard: { items: ["K.Ganesh","yashwanth","Tejesh"], count: 10, size: [14, 22], dur: [16, 26], dir: "down", opacity: 0.28 },
+  standard: { items: [""], count: 10, size: [14, 22], dur: [16, 26], dir: "down", opacity: 0.28 },
   rgbclr: { items: ["🎮", "🕹️", "👾", "💎", "⚡", "🌈"], count: 18, size: [16, 28], dur: [8, 15], dir: "down", opacity: 0.5 },
   cyberpunk: { items: ["🤖", "🔷", "💠", "🛰️", "⚡", "🔮"], count: 16, size: [14, 26], dur: [10, 18], dir: "down", opacity: 0.45 },
   emerald: { items: ["🍃", "🌿", "🦋", "🍀", "🐞", "🌱"], count: 18, size: [16, 26], dur: [12, 22], dir: "down", opacity: 0.5 },
